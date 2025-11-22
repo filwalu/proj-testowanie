@@ -1,0 +1,23 @@
+{
+  "name": "proj-testowanie",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:k6": "dotenv -e .env -- k6 run k6-moodle.js",
+    "test:selenium": "node selenium-moodle.js",
+    "test:selenium:courses": "node selenium-moodle-courses.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv-cli": "^11.0.0",
+    "k6": "^0.0.0"
+  },
+  "devDependencies": {
+    "chromedriver": "^142.0.3",
+    "dotenv-cli": "^7.4.2",
+    "selenium-webdriver": "^4.38.0"
+  }
+}
